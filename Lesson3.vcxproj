@@ -127,6 +127,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="HomeWork.cpp" />
     <ClCompile Include="Lesson3.cpp" />
     <ClCompile Include="practice.cpp" />
   </ItemGroup>
